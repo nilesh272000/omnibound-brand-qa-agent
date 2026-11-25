@@ -1,0 +1,7 @@
+# One command:  docker compose up --build
+services:
+  api:
+    build: .
+    env_file: .env
+    ports:
+      - "8000:8000"

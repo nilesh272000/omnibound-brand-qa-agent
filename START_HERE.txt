@@ -1,0 +1,44 @@
+OMNIBOUND BRAND Q&A AGENT - HOW TO RUN (Windows)
+=================================================
+
+You need: Python 3.11 or newer (3.12 recommended; the script finds it automatically), an OpenAI API key, a Pinecone API key
+(free tier at app.pinecone.io). Docker is optional.
+
+OPTION A - double-click (no Docker)
+  1. Double-click run_windows.bat
+     - First time: Notepad opens a new .env file. Paste your two keys:
+         OPENAI_API_KEY=sk-...
+         PINECONE_API_KEY=pcsk_...
+       Save, close Notepad, and double-click run_windows.bat again.
+     - First real start installs packages (a few minutes), creates the Pinecone
+       index (about 1 minute), then opens http://localhost:8000/docs in your browser.
+  2. Keep that window open while you use the API. Ctrl+C stops it.
+
+OPTION B - Docker (the brief's "one command")
+  1. Copy .env.example to .env and add your two keys.
+  2. Open Docker Desktop, then in this folder run:   docker compose up --build
+  3. Open http://localhost:8000/docs
+
+TRY IT (in the browser at /docs, "Try it out" on each endpoint)
+  1. GET  /health                        -> both reachable: true
+  2. POST /tenants/acme/ingest           -> body = contents of data\acme_corpus.json
+  3. POST /tenants/acme/ask              -> {"question": "What do reviewers say about Asana's pricing compared to Trello?"}
+  4. POST /tenants/acme/ask              -> {"question": "What is the capital of France?"}
+  5. POST /tenants/globex/ask            -> same question as 3 (gets nothing from acme)
+  6. Repeat step 2, wait ~10 s, GET /tenants/acme/stats -> vector_count unchanged
+
+  Or run the whole demo in a second PowerShell window:
+     powershell -ExecutionPolicy Bypass -File scripts\demo.ps1
+
+TESTS (no keys, no internet)
+  Double-click test_windows.bat    (or: docker compose run --rm api python -m pytest -v)
+
+IF SOMETHING GOES WRONG
+  - "Missing or placeholder keys"   -> .env still has sk-... / pcsk_... ; paste real keys.
+  - Many URLs in failed_documents  -> some sites block scrapers. Run once:
+        .venv\Scripts\python.exe scripts\snapshot_corpus.py
+    then ingest data\acme_corpus_text.json instead (demo.ps1 data\acme_corpus_text.json).
+  - Model not found                -> set LLM_MODEL=gpt-4.1-mini (or another model you have) in .env
+  - Port 8000 busy                 -> close the other program, or edit the port in run_windows.bat
+
+More detail: README.md.  Video script + interview prep: VIDEO_SCRIPT.md.

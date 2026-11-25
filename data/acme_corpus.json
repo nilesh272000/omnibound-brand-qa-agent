@@ -1,0 +1,18 @@
+{
+  "documents": [
+    {"url": "https://www.techrepublic.com/article/trello-vs-asana/", "brand": "Asana"},
+    {"url": "https://asana.com/resources/asana-vs-trello", "brand": "Asana"},
+    {"url": "https://nira.com/asana-vs-trello/", "brand": "Asana"},
+    {"url": "https://monday.com/blog/project-management/trello-or-asana-how-to-choose-the-right-tool-for-your-team/", "brand": "Trello"},
+    {"url": "https://learn.g2.com/trello-vs-asana", "brand": "Trello"},
+    {"url": "https://www.softwareadvice.com/project-management/trello-vs-asana", "brand": "Trello"},
+    {"url": "https://ramp.com/vendors/trello/alternatives/trello-vs-asana", "brand": "Trello"},
+    {"url": "https://techrepublic.com/article/project-management-software", "brand": "ClickUp"},
+    {"url": "https://clickup.com/blog/clickup-vs-notion/", "brand": "ClickUp"},
+    {"url": "https://dev.to/calvin_zhan_743/clickup-vs-mondaycom-vs-notion-honest-comparison-after-6-months-39h7", "brand": "ClickUp"},
+    {"url": "https://monday.com/blog/project-management/monday-com-vs-clickup/", "brand": "monday.com"},
+    {"url": "https://cybernews.com/ai-tools/best-project-management-software/", "brand": "monday.com"},
+    {"url": "https://cloudwards.net/best-project-management-software-for-small-business/", "brand": "monday.com"},
+    {"url": "https://clickup.com/blog/notion-vs-monday/", "brand": "Notion"}
+  ]
+}
