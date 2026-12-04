@@ -1,0 +1,9 @@
+﻿RAG Evaluation Development
+
+Purpose:
+Evaluate the quality of the RAG application.
+
+Evaluation areas:
+- Retrieval relevance
+- Answer quality
+- Citation correctness
