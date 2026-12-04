@@ -7,3 +7,5 @@ Evaluation areas:
 - Retrieval relevance
 - Answer quality
 - Citation correctness
+
+Team collaboration workflow verified.
