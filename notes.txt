@@ -9,3 +9,14 @@ Evaluation areas:
 - Citation correctness
 
 Team collaboration workflow verified.
+
+
+Workplace Practice - Feature Development
+
+RAG evaluation workflow:
+- Measure retrieval relevance.
+- Evaluate generated answer quality.
+- Verify citation correctness.
+- Document evaluation observations.
+
+R       A        G
